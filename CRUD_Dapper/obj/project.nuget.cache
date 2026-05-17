@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "AG9wot6EYz4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nicol\\source\\repos\\SirProject-CRUD---ASP.NET-e-DAPPER\\CRUD_Dapper\\CRUD_Dapper.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nicol\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
+    "C:\\Users\\nicol\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
